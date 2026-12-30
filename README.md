@@ -2,7 +2,7 @@
 
 An unofficial, community-oriented isometric cult layout planner and resource simulator for **Cult of the Lamb** and its Woolhaven expansion. It began as a personal project to explore the trade-offs between food security, follower labor, resource production, protection coverage and the amount of space occupied.
 
-[Live planner](https://woolhaven-cult-planner.zippyboard16.chatgpt.site/)
+[Live planner](https://vitorhgbds.github.io/cult-planner-woolhaven/)
 
 ## Run locally
 
