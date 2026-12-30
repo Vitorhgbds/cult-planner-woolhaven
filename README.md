@@ -53,6 +53,6 @@ The exact comparator and autonomy definition are documented in [Optimization](do
 
 ## Credits and status
 
-Special thanks to Reddit users **u/hellokitty_marsh** and **u/thebabybees** for sharing community floor plans that inspired this project, and the Cult of the Lamb Wiki, Just Game Guides and other contributors listed in the references. The planner is unofficial and not endorsed by Massive Monster or Devolver Digital. The project is a model, not an authoritative recreation of game mechanics. Third-party game artwork and community references retain their respective rights; no third-party license is implied.
+Special thanks to the [r/CultOfTheLamb](https://www.reddit.com/r/CultOfTheLamb/) community. While browsing the subreddit, I found community floor plans that inspired this project. Their authors are credited beneath the respective images in the reference viewer. Thanks also to the Cult of the Lamb Wiki, Just Game Guides and the other reference sources. The planner is unofficial and not endorsed by Massive Monster or Devolver Digital. The project is a model, not an authoritative recreation of game mechanics. Third-party game artwork and community references retain their respective rights; no third-party license is implied.
 
 This repository captures the existing v59 site source. The original hosting-specific project identity and third-party/reference photographs are not included in the public repository. The public copy gracefully handles missing optional reference photos; see the asset instructions. The production site is unchanged.
