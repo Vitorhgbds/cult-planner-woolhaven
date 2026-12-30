@@ -4,7 +4,7 @@
 
 - [r/CultOfTheLamb](https://www.reddit.com/r/CultOfTheLamb/) — community resources and discussions.
 
-The floor plans were discovered while browsing r/CultOfTheLamb; their authors are credited beneath the individual images in the reference viewer. The 16 gameplay photographs were supplied during development. Their digitization forms the terrain mask. Exact counts describe the planner's digitization, not official measurements. The public source repository does not redistribute the original reference images; the reference viewer and expected file names are retained for local authorized use. See [asset instructions](../dist/refs/README.md).
+The floor plans were discovered while browsing r/CultOfTheLamb; their authors are credited beneath the individual images in the reference viewer. The 16 gameplay photographs were supplied during development. Their digitization forms the terrain mask. Exact counts describe the planner's digitization, not official measurements. The public source repository does not redistribute the original reference images; the public reference viewer loads the images from the existing hosted reference collection, with optional authorized local copies supported for development. See [asset instructions](../dist/refs/README.md).
 
 ## Game data and guides
 
